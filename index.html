@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem;
+    color: #1a1c22; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e8ee; background: #0f1116; }
+    a { color: #6cc7ff; }
+    hr { border-color: #2a2f3b; }
+    .note { background: #171a22; border-color: #2a2f3b; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .sub { color: #6b7280; margin-top: 0; }
+  .note {
+    background: #f5f6f8; border: 1px solid #e3e6ea;
+    border-radius: 8px; padding: 1rem 1.25rem;
+  }
+  hr { border: 0; border-top: 1px solid #e3e6ea; margin: 2.5rem 0 1.25rem; }
+  footer { color: #6b7280; font-size: .875rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for Vesper</h1>
+<p class="sub">Last updated: 7 August 2026</p>
+
+<div class="note">
+  <strong>The short version:</strong> Vesper does not collect, store, transmit,
+  or share any personal information. There is no account, no analytics, no
+  advertising, and no tracking of any kind.
+</div>
+
+<p>Vesper is a controller for LIFX Wi-Fi smart lights, published by tallman.</p>
+
+<h2>What Vesper does on your device</h2>
+<p>
+  Vesper communicates with smart light bulbs and bridges on the same local
+  Wi-Fi network as your device, directly, over your own network. No information
+  about you is sent to us. We operate no servers and receive no data of any
+  kind.
+</p>
+<p>
+  <strong>One exception, and only if you choose it.</strong> If you connect
+  Philips Hue lights, Vesper needs your Hue Bridge's address on your network.
+  To find it, it asks Philips' public bridge-discovery service
+  (<code>discovery.meethue.com</code>), which answers with the bridge's local
+  address. That request necessarily reveals your device's public IP address to
+  Philips, as any web request does. It contains no other information, no
+  identifier, and nothing about your lights or your use of the app. You can
+  avoid the request entirely by typing your bridge's IP address in yourself.
+</p>
+<p>
+  Apart from that optional lookup, Vesper makes no internet connections and
+  functions fully with no internet access at all.
+</p>
+
+<h2>Information stored on your device</h2>
+<p>
+  Vesper saves your own preferences — such as volume level, timer times, and
+  effect settings — in the app's private storage on your device. This
+  information never leaves your device, is not readable by other apps, and is
+  permanently deleted when you uninstall Vesper.
+</p>
+<p>
+  Vesper does not read your contacts, photos, files, location, camera,
+  microphone, or any other personal data.
+</p>
+
+<h2>Permissions</h2>
+<p>
+  Vesper requests only the permissions needed to find and control lights on
+  your local network:
+</p>
+<ul>
+  <li><strong>Internet / network access</strong> — required by Android to open
+      a network socket. Used solely for local communication with your bulbs.</li>
+  <li><strong>Network and Wi-Fi state</strong> — to detect the network
+      interfaces used to reach your bulbs.</li>
+  <li><strong>Multicast / broadcast</strong> — to discover bulbs, which
+      requires sending a broadcast message that bulbs respond to.</li>
+</ul>
+<p>
+  Vesper does not request location, storage, camera, microphone, contacts, or
+  any other sensitive permission.
+</p>
+
+<h2>Children</h2>
+<p>
+  Vesper is not directed at children and collects no data from anyone,
+  including children.
+</p>
+
+<h2>Third parties</h2>
+<p>
+  Vesper contains no advertising SDKs, no analytics SDKs, and no third-party
+  tracking libraries. No data is shared with anyone because no data is
+  collected.
+</p>
+
+<h2>Changes</h2>
+<p>
+  If this policy changes, the updated version will be posted at this address
+  and the date above will change.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy:
+  <a href="mailto:tallmancodes@gmail.com">tallmancodes@gmail.com</a>
+</p>
+
+<hr>
+<footer>
+  Vesper is an independent app. It is not made by, affiliated with, or endorsed
+  by LIFX. LIFX is a trademark of its respective owner.
+</footer>
+
+</body>
+</html>
